@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <title>R_Games | خانه بازی</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="logo">R</span><span>R_Games</span></a>
+    <nav><a href="#games">بازی‌ها</a><a href="#news">اخبار</a><a href="#about">درباره ما</a></nav>
+    <button class="outline" id="adminOpen">ورود مدیر</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">دنیای بازی‌های R_Games</p>
+        <h1>بازی کن؛ <span>متفاوت تجربه کن.</span></h1>
+        <p>خانه رسمی بازی‌ها، خبرها و پروژه‌های تیم R_Games.</p>
+        <a class="primary" href="#games">مشاهده بازی‌ها</a>
+      </div>
+      <div class="hero-mark"><span>R</span><small>GAMES</small></div>
+    </section>
+
+    <section id="games" class="section">
+      <div class="section-head"><div><p class="eyebrow">PLAY NOW</p><h2>بازی‌های کوچک</h2></div><span class="muted">بازی‌های بیشتر به‌زودی</span></div>
+      <article class="game-card">
+        <div class="game-icon">⚡</div>
+        <div class="game-info"><h3>چالش سرعت واکنش</h3><p>وقتی دایره سبز شد، سریع روی آن بزن!</p><p id="gameStatus" class="status">برای شروع آماده‌ای؟</p></div>
+        <div class="game-action"><button class="primary" id="startGame">شروع بازی</button><strong id="score">—</strong></div>
+      </article>
+    </section>
+
+    <section id="news" class="section">
+      <div class="section-head"><div><p class="eyebrow">LATEST UPDATES</p><h2>آخرین اخبار</h2></div></div>
+      <div id="newsList" class="news-list"><article class="news-item"><span class="news-tag">R_Games</span><h3>به سایت رسمی R_Games خوش آمدید</h3><p>خبرهای رسمی پروژه‌ها در این بخش منتشر می‌شوند.</p></article></div>
+    </section>
+
+    <section id="about" class="section about"><p class="eyebrow">ABOUT US</p><h2>درباره R_Games</h2><p>R_Games یک پروژه مستقل برای ساخت و معرفی تجربه‌های سرگرم‌کننده است.</p></section>
+  </main>
+
+  <footer>© <span id="year"></span> R_Games — همه حقوق محفوظ است.</footer>
+
+  <dialog id="adminDialog">
+    <form method="dialog" class="dialog-close"><button class="close" aria-label="بستن">×</button></form>
+    <h2>ورود مدیر</h2>
+    <p class="muted">پس از راه‌اندازی Supabase، ورود مدیر از این بخش فعال می‌شود.</p>
+    <label>ایمیل مدیر<input id="adminEmail" type="email" placeholder="ایمیل"></label>
+    <label>رمز عبور<input id="adminPassword" type="password" placeholder="رمز عبور"></label>
+    <button class="primary" id="adminLogin" type="button">ورود</button>
+    <p id="adminMessage" class="status"></p>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
